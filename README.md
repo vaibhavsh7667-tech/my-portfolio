@@ -1,11 +1,19 @@
-<div align="center">
+# Personal portfolio
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+A responsive, static portfolio highlighting interests in cybersecurity, artificial
+intelligence, and software development. It uses plain HTML, CSS, and JavaScript, so
+there is no build step or dependency installation.
 
-  <h1>Built with AI Studio</h2>
+## Run locally
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+Open `index.html` in a browser, or serve this directory with any static file server.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Personalize
 
-</div>
+- Update the display name and introductory copy in `index.html`.
+- Replace the GitHub profile URL with the correct profile or preferred contact links.
+- Add project write-ups to the selected work section as projects are ready to share.
+- Adjust colors, typography, and layout in `styles.css`.
+
+The current page intentionally avoids invented project descriptions or contact
+details. Google Fonts are loaded remotely; system font fallbacks are included.
